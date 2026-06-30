@@ -1,0 +1,69 @@
+
+==================================================
+deepset/roberta-base-squad2
+Q: When was Elon Musk born?
+A: June 28, 1971
+Score: 0.9155038595199585
+
+Q: Where was Elon Musk born?
+A: Pretoria, South Africa
+Score: 0.7402582168579102
+
+Q: What university did Elon Musk attend?
+A: University of Pretoria
+Score: 0.8212422728538513
+
+Q: Which company did Elon Musk found?
+A: SpaceX
+Score: 0.5977105498313904
+
+Q: When did Elon Musk become CEO of Tesla?
+A: 2008
+Score: 0.9183797836303711
+
+
+==================================================
+distilbert/distilbert-base-cased-distilled-squad
+Q: When was Elon Musk born?
+A: June 28, 1971
+Score: 0.9876707792282104
+
+Q: Where was Elon Musk born?
+A: UK
+Score: 0.9598512053489685
+
+Q: What university did Elon Musk attend?
+A: University of Pennsylvania
+Score: 0.9843249917030334
+
+Q: Which company did Elon Musk found?
+A: SpaceX
+Score: 0.9686778783798218
+
+Q: When did Elon Musk become CEO of Tesla?
+A: June 28, 1971
+Score: 0.9882346391677856
+
+
+==================================================
+google-bert/bert-large-uncased-whole-word-masking-finetuned-squad
+Q: When was Elon Musk born?
+A: June 28, 1971
+Score: 0.9501962661743164
+
+Q: Where was Elon Musk born?
+A: Pretoria, South Africa
+Score: 0.9330875873565674
+
+Q: What university did Elon Musk attend?
+A: University of Southern California
+Score: 0.9582260847091675
+
+Q: Which company did Elon Musk found?
+A: SpaceX
+Score: 0.9898092150688171
+
+Q: When did Elon Musk become CEO of Tesla?
+A: 2008
+Score: 0.987822949886322
+
